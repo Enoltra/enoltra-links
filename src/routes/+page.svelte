@@ -130,18 +130,6 @@
 
   <main class="content-wrapper">
 
-    <!-- ========= UPCOMING EVENT ========= -->
-    <section class="content-section" style="padding-top: 0.5rem;">
-      <div class="link-card">
-        <img src="/cosmic-egg.webp" alt="Cosmic BirthRave" class="card-image" width="64" height="64" loading="lazy"/>
-        <div class="card-content">
-          <h3>Cosmic BirthRave</h3>
-          <p>Upcoming at Rhiz, Vienna</p>
-          <a href="https://ra.co/events/2563381" target="_blank" rel="noopener noreferrer" class="button-outline" on:click={() => track('EventClick', { event: 'Cosmic BirthRave', location: 'top_card' })}>Get tickets</a>
-        </div>
-      </div>
-    </section>
-
     <!-- ========= RELEASES ========= -->
     <section id="releases" class="content-section">
       <h2>Releases</h2>
