@@ -120,7 +120,7 @@
           <a href="#youtube">YouTube</a>
           <a href="#collectives">Collectives</a>
           <a href="#newsletter">Newsletter</a>
-          <a href="https://www.figma.com/proto/GPUYzijAWnOQiZq1ybTX9U/Enoltra-EPK?node-id=2843-3&t=fuvzTvd5wLEhd2nj-1" target="_blank" rel="noopener noreferrer" on:click={() => track('EPKView', { location: 'nav' })}>EPK</a>
+          <a href="https://epk.enoltra.com" target="_blank" rel="noopener noreferrer" on:click={() => track('EPKView', { location: 'nav' })}>EPK</a>
         </nav>
         <div class="anchor-nav-fade anchor-nav-fade--left"></div>
         <div class="anchor-nav-fade anchor-nav-fade--right"></div>
@@ -236,7 +236,7 @@
           <h3>Electronic Press Kit</h3>
           <p>Artist bio, sets, music catalogue & everything a booker needs</p>
         </div>
-        <a href="https://www.figma.com/proto/GPUYzijAWnOQiZq1ybTX9U/Enoltra-EPK?node-id=2843-3&t=fuvzTvd5wLEhd2nj-1" target="_blank" rel="noopener noreferrer" class="button-outline" on:click={() => track('EPKView', { location: 'epk_card' })}>View EPK</a>
+        <a href="https://epk.enoltra.com" target="_blank" rel="noopener noreferrer" class="button-outline" on:click={() => track('EPKView', { location: 'epk_card' })}>View EPK</a>
       </div>
     </section>
 
